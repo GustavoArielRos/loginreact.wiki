@@ -26,6 +26,10 @@ eu criei usando o vs 2019
 
 # SQL
 
+![image](https://github.com/user-attachments/assets/4966aa92-47e9-4714-b389-e0fb3619117f)
+
+![image](https://github.com/user-attachments/assets/1c31f5d1-4ee3-45a2-8354-4f522f54abfa)
+
 # BACKEND 2
 
 ![image](https://github.com/user-attachments/assets/514726b9-ef2d-423d-9bbe-1968a2573241)
